@@ -7,9 +7,9 @@
     "final_rows": 83,
     "drop_duplicates": true
   },
-  "best_model": "GBDT",
-  "split_test_accuracy": 0.7647058823529411,
-  "split_test_f1_macro": 0.762962962962963,
+  "best_model": "XGBoost",
+  "split_test_accuracy": 0.8823529411764706,
+  "split_test_f1_macro": 0.8740740740740741,
   "cv_best_model": "GBDT",
   "cv_best_f1_mean": 0.8720250120250121,
   "cv_best_f1_std": 0.05832339939622156,
@@ -31,11 +31,11 @@
     },
     {
       "scenario": "删除重复样本",
-      "model": "GBDT",
-      "accuracy": 0.7647058823529411,
-      "precision_macro": 0.7833333333333333,
-      "recall_macro": 0.7523809523809524,
-      "f1_macro": 0.762962962962963,
+      "model": "XGBoost",
+      "accuracy": 0.8823529411764706,
+      "precision_macro": 0.8916666666666666,
+      "recall_macro": 0.8666666666666667,
+      "f1_macro": 0.8740740740740741,
       "train_rows": 66,
       "test_rows": 17,
       "final_rows": 83,
@@ -52,51 +52,46 @@
       "count": 1
     },
     {
-      "actual": "medium",
-      "predicted": "high",
-      "count": 1
-    },
-    {
       "actual": "high",
       "predicted": "medium",
-      "count": 2
+      "count": 1
     }
   ],
   "top_features_by_permutation": [
     {
-      "feature": "pH",
-      "feature_cn": "酸碱度",
-      "model_importance": 0.23084179933713792,
-      "permutation_importance_mean": 0.18258673425340094,
-      "permutation_importance_std": 0.0660082620259331
-    },
-    {
       "feature": "Temperature",
       "feature_cn": "温度",
-      "model_importance": 0.38382410106364345,
-      "permutation_importance_mean": 0.16975072857425802,
-      "permutation_importance_std": 0.07289979962350496
+      "model_importance": 0.21175162494182587,
+      "permutation_importance_mean": 0.1961801016702978,
+      "permutation_importance_std": 0.06988290637071157
     },
     {
-      "feature": "Fat",
-      "feature_cn": "脂肪指标是否合格",
-      "model_importance": 0.09365908176773675,
-      "permutation_importance_mean": 0.14758984116827253,
-      "permutation_importance_std": 0.07142523135965854
-    },
-    {
-      "feature": "Taste",
-      "feature_cn": "口感是否正常",
-      "model_importance": 0.06667444859716248,
-      "permutation_importance_mean": 0.03374277320355755,
-      "permutation_importance_std": 0.06631368244950632
+      "feature": "pH",
+      "feature_cn": "酸碱度",
+      "model_importance": 0.1646738052368164,
+      "permutation_importance_mean": 0.185956820956821,
+      "permutation_importance_std": 0.08483828419904771
     },
     {
       "feature": "Odor",
       "feature_cn": "气味是否正常",
-      "model_importance": 0.05676708923392334,
-      "permutation_importance_mean": 0.019766714766714787,
-      "permutation_importance_std": 0.02456652556177772
+      "model_importance": 0.13252849876880646,
+      "permutation_importance_mean": 0.09711695348950258,
+      "permutation_importance_std": 0.05108367614701418
+    },
+    {
+      "feature": "Fat",
+      "feature_cn": "脂肪指标是否合格",
+      "model_importance": 0.17562095820903778,
+      "permutation_importance_mean": 0.07881581925699581,
+      "permutation_importance_std": 0.08182800079887043
+    },
+    {
+      "feature": "Taste",
+      "feature_cn": "口感是否正常",
+      "model_importance": 0.09692973643541336,
+      "permutation_importance_mean": 0.05275846702317296,
+      "permutation_importance_std": 0.049818023856330065
     }
   ]
 }

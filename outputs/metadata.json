@@ -1,5 +1,5 @@
 {
-  "best_model_name": "GBDT",
+  "best_model_name": "XGBoost",
   "features": [
     "pH",
     "Temperature",
@@ -26,6 +26,18 @@
     "drop_duplicates": true
   },
   "model_results": [
+    {
+      "scenario": "删除重复样本",
+      "model": "XGBoost",
+      "accuracy": 0.8823529411764706,
+      "precision_macro": 0.8916666666666666,
+      "recall_macro": 0.8666666666666667,
+      "f1_macro": 0.8740740740740741,
+      "train_rows": 66,
+      "test_rows": 17,
+      "final_rows": 83,
+      "duplicate_rows": 976
+    },
     {
       "scenario": "删除重复样本",
       "model": "GBDT",
@@ -97,7 +109,19 @@
       "test_rows": 17,
       "final_rows": 83,
       "duplicate_rows": 976
+    },
+    {
+      "scenario": "删除重复样本",
+      "model": "LightGBM",
+      "accuracy": 0.5294117647058824,
+      "precision_macro": 0.49603174603174605,
+      "recall_macro": 0.5238095238095238,
+      "f1_macro": 0.5014245014245015,
+      "train_rows": 66,
+      "test_rows": 17,
+      "final_rows": 83,
+      "duplicate_rows": 976
     }
   ],
-  "feature_importance_model": "GBDT"
+  "feature_importance_model": "XGBoost"
 }
