@@ -1,0 +1,11 @@
+# 核心依赖
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.2
+matplotlib>=3.7
+joblib>=1.3
+streamlit>=1.32
+
+# 增强模型：截图课程内容中包含 XGBoost / LightGBM，本项目已加入自动对比
+xgboost>=2.0
+lightgbm>=4.0

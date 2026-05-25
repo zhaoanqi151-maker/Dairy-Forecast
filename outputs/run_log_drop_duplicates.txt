@@ -1,0 +1,35 @@
+============================================================
+数据来源：真实公开数据文件 data/milknew.csv；已启用去重实验模式
+原始样本数：1059
+重复样本数：976
+最终建模样本数：83
+标签分布：
+Grade
+medium    34
+low       26
+high      23
+Name: count, dtype: int64
+============================================================
+正在训练模型：Logistic Regression
+正在训练模型：Decision Tree
+正在训练模型：Random Forest
+正在训练模型：SVM-RBF
+正在训练模型：KNN
+正在训练模型：GBDT
+正在训练模型：XGBoost
+正在训练模型：LightGBM
+
+模型对比结果：
+              model  accuracy  precision_macro  recall_macro  f1_macro
+            XGBoost  0.882353         0.891667      0.866667  0.874074
+               GBDT  0.764706         0.783333      0.752381  0.762963
+      Decision Tree  0.764706         0.815476      0.733333  0.723810
+      Random Forest  0.764706         0.815476      0.733333  0.723810
+                KNN  0.705882         0.708333      0.704762  0.679487
+Logistic Regression  0.647059         0.675000      0.657143  0.632168
+            SVM-RBF  0.588235         0.590476      0.590476  0.590476
+           LightGBM  0.529412         0.496032      0.523810  0.501425
+
+最优模型：XGBoost
+模型已保存：/mnt/data/milk_quality_project/milk_quality_project/models/best_model.joblib
+结果已保存：/mnt/data/milk_quality_project/milk_quality_project/outputs

@@ -1,0 +1,103 @@
+{
+  "best_model_name": "GBDT",
+  "features": [
+    "pH",
+    "Temperature",
+    "Taste",
+    "Odor",
+    "Fat",
+    "Turbidity",
+    "Colour"
+  ],
+  "target": "Grade",
+  "labels": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "data_source": "真实公开数据文件 data/milknew.csv；已启用去重实验模式",
+  "n_samples": 83,
+  "test_size": 0.2,
+  "data_summary": {
+    "raw_rows": 1059,
+    "rows_after_missing": 1059,
+    "duplicate_rows": 976,
+    "final_rows": 83,
+    "drop_duplicates": true
+  },
+  "model_results": [
+    {
+      "scenario": "删除重复样本",
+      "model": "GBDT",
+      "accuracy": 0.7647058823529411,
+      "precision_macro": 0.7833333333333333,
+      "recall_macro": 0.7523809523809524,
+      "f1_macro": 0.762962962962963,
+      "train_rows": 66,
+      "test_rows": 17,
+      "final_rows": 83,
+      "duplicate_rows": 976
+    },
+    {
+      "scenario": "删除重复样本",
+      "model": "Decision Tree",
+      "accuracy": 0.7647058823529411,
+      "precision_macro": 0.8154761904761904,
+      "recall_macro": 0.7333333333333334,
+      "f1_macro": 0.7238095238095239,
+      "train_rows": 66,
+      "test_rows": 17,
+      "final_rows": 83,
+      "duplicate_rows": 976
+    },
+    {
+      "scenario": "删除重复样本",
+      "model": "Random Forest",
+      "accuracy": 0.7647058823529411,
+      "precision_macro": 0.8154761904761904,
+      "recall_macro": 0.7333333333333334,
+      "f1_macro": 0.7238095238095239,
+      "train_rows": 66,
+      "test_rows": 17,
+      "final_rows": 83,
+      "duplicate_rows": 976
+    },
+    {
+      "scenario": "删除重复样本",
+      "model": "KNN",
+      "accuracy": 0.7058823529411765,
+      "precision_macro": 0.7083333333333334,
+      "recall_macro": 0.7047619047619048,
+      "f1_macro": 0.6794871794871794,
+      "train_rows": 66,
+      "test_rows": 17,
+      "final_rows": 83,
+      "duplicate_rows": 976
+    },
+    {
+      "scenario": "删除重复样本",
+      "model": "Logistic Regression",
+      "accuracy": 0.6470588235294118,
+      "precision_macro": 0.6749999999999999,
+      "recall_macro": 0.6571428571428571,
+      "f1_macro": 0.6321678321678322,
+      "train_rows": 66,
+      "test_rows": 17,
+      "final_rows": 83,
+      "duplicate_rows": 976
+    },
+    {
+      "scenario": "删除重复样本",
+      "model": "SVM-RBF",
+      "accuracy": 0.5882352941176471,
+      "precision_macro": 0.5904761904761905,
+      "recall_macro": 0.5904761904761905,
+      "f1_macro": 0.5904761904761905,
+      "train_rows": 66,
+      "test_rows": 17,
+      "final_rows": 83,
+      "duplicate_rows": 976
+    }
+  ],
+  "feature_importance_model": "GBDT"
+}
